@@ -1,0 +1,17 @@
+C:\Users\Tommy\Desktop\Inventory Management System\bin\Debug\Inventory Management System.exe.config
+C:\Users\Tommy\Desktop\Inventory Management System\bin\Debug\Inventory Management System.exe
+C:\Users\Tommy\Desktop\Inventory Management System\bin\Debug\Inventory Management System.pdb
+C:\Users\Tommy\Desktop\Inventory Management System\obj\Debug\Inventory Management System.csproj.AssemblyReference.cache
+C:\Users\Tommy\Desktop\Inventory Management System\obj\Debug\Inventory_Management_System.Properties.Resources.resources
+C:\Users\Tommy\Desktop\Inventory Management System\obj\Debug\Inventory Management System.csproj.GenerateResource.cache
+C:\Users\Tommy\Desktop\Inventory Management System\obj\Debug\Inventory Management System.csproj.CoreCompileInputs.cache
+C:\Users\Tommy\Desktop\Inventory Management System\obj\Debug\Inventory Management System.exe
+C:\Users\Tommy\Desktop\Inventory Management System\obj\Debug\Inventory Management System.pdb
+C:\Users\Tommy\Desktop\Inventory Management System\obj\Debug\Inventory_Management_System.MainForm.resources
+C:\Users\Tommy\Desktop\Inventory Management System\obj\Debug\Inventory_Management_System.Brand.resources
+C:\Users\Tommy\Desktop\Inventory Management System\obj\Debug\Inventory_Management_System.BrandModule.resources
+C:\Users\Tommy\Desktop\Inventory Management System\obj\Debug\Inventory_Management_System.Category.resources
+C:\Users\Tommy\Desktop\Inventory Management System\obj\Debug\Inventory_Management_System.CategoryModule.resources
+C:\Users\Tommy\Desktop\Inventory Management System\obj\Debug\Inventory_Management_System.Product.resources
+C:\Users\Tommy\Desktop\Inventory Management System\obj\Debug\Inventory_Management_System.PrductModule.resources
+C:\Users\Tommy\Desktop\Inventory Management System\obj\Debug\Inventory Management System.exe.config

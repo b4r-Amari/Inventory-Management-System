@@ -1,0 +1,95 @@
+CREATE DATABASE POS_IMS
+GO
+
+USE POS_IMS;
+GO
+
+CREATE TABLE tblRole (
+    RoleID INT PRIMARY KEY IDENTITY(1,1),
+    RoleName VARCHAR(50) UNIQUE NOT NULL
+);
+
+CREATE TABLE tblUser (
+    UserID INT PRIMARY KEY IDENTITY(1,1),
+    Username VARCHAR(50) UNIQUE NOT NULL,
+    FullName VARCHAR(100) NOT NULL,
+    PasswordHash NVARCHAR(255) NOT NULL,
+    RoleID INT FOREIGN KEY REFERENCES tblRole(RoleID),
+    IsActive BIT NOT NULL DEFAULT 1
+);
+
+CREATE TABLE tblStore (
+    StoreID INT PRIMARY KEY IDENTITY(1,1),
+    Name VARCHAR(100) NOT NULL,
+    Address VARCHAR(255)
+);
+
+CREATE TABLE tblCategory (
+    CategoryID INT PRIMARY KEY IDENTITY(1,1),
+    Name VARCHAR(50) UNIQUE NOT NULL
+);
+
+CREATE TABLE tblBrand (
+    BrandID INT PRIMARY KEY IDENTITY(1,1),
+    Name VARCHAR(50) UNIQUE NOT NULL
+);
+
+CREATE TABLE tblSupplier (
+    SupplierID INT PRIMARY KEY IDENTITY(1,1),
+    SupplierName VARCHAR(100) NOT NULL,
+    Address VARCHAR(255),
+    ContactPerson VARCHAR(50),
+    Phone VARCHAR(20),
+    Email VARCHAR(100),
+    FaxNo VARCHAR(20)
+);
+
+CREATE TABLE tblProduct (
+    ProductID INT PRIMARY KEY IDENTITY(1,1),
+    ProductCode VARCHAR(50) UNIQUE NOT NULL,
+    Barcode VARCHAR(50) UNIQUE,
+    Description VARCHAR(255),
+    BrandID INT FOREIGN KEY REFERENCES tblBrand(BrandID),
+    CategoryID INT FOREIGN KEY REFERENCES tblCategory(CategoryID),
+    Price DECIMAL(10, 2) NOT NULL CHECK (Price >= 0),
+    CurrentStock INT NOT NULL DEFAULT 0,
+    Reorder INT NOT NULL DEFAULT 0
+);
+CREATE TABLE tblStockEntry (
+    StockEntryID INT PRIMARY KEY IDENTITY(1,1),
+    ReferenceNo VARCHAR(50),
+    ProductID INT FOREIGN KEY REFERENCES tblProduct(ProductID),
+    Quantity INT NOT NULL CHECK (Quantity > 0),
+    StockInDate DATETIME2 NOT NULL DEFAULT GETDATE(),
+    UserID INT FOREIGN KEY REFERENCES tblUser(UserID),
+    SupplierID INT FOREIGN KEY REFERENCES tblSupplier(SupplierID)
+);
+
+CREATE TABLE tblStockAdjustment (
+    StockAdjID INT PRIMARY KEY IDENTITY(1,1),
+    ReferenceNo VARCHAR(50),
+    ProductID INT FOREIGN KEY REFERENCES tblProduct(ProductID),
+    Quantity INT NOT NULL CHECK (Quantity != 0),
+    Action VARCHAR(100) NOT NULL,
+    Remarks VARCHAR(255),
+    UserID INT FOREIGN KEY REFERENCES tblUser(UserID),
+    AdjustmentDate DATETIME2 NOT NULL DEFAULT GETDATE()
+);
+
+CREATE TABLE tblTransaction (
+    TransactionID INT PRIMARY KEY IDENTITY(1,1),
+    InvoiceNo VARCHAR(50) UNIQUE NOT NULL,
+    TransactionDate DATETIME2 NOT NULL DEFAULT GETDATE(),
+    UserID INT FOREIGN KEY REFERENCES tblUser(UserID),
+    TotalAmount DECIMAL(10, 2) NOT NULL,
+    DiscountAmount DECIMAL(10, 2) NOT NULL DEFAULT 0
+);
+
+CREATE TABLE tblTransactionItem (
+    TransactionItemID INT PRIMARY KEY IDENTITY(1,1),
+    TransactionID INT FOREIGN KEY REFERENCES tblTransaction(TransactionID),
+    ProductID INT FOREIGN KEY REFERENCES tblProduct(ProductID),
+    Price DECIMAL(10, 2) NOT NULL,
+    Quantity INT NOT NULL,
+    Discount DECIMAL(10, 2) NOT NULL DEFAULT 0
+);

@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Tommy\\Desktop\\Inventory Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB665CB-7CFE-4239-B8E5-0A9E41ADCAB5}|Inventory Management System.csproj|c:\\users\\tommy\\desktop\\inventory management system\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB665CB-7CFE-4239-B8E5-0A9E41ADCAB5}|Inventory Management System.csproj|solutionrelative:product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB665CB-7CFE-4239-B8E5-0A9E41ADCAB5}|Inventory Management System.csproj|C:\\Users\\Tommy\\Desktop\\Inventory Management System\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB665CB-7CFE-4239-B8E5-0A9E41ADCAB5}|Inventory Management System.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB665CB-7CFE-4239-B8E5-0A9E41ADCAB5}|Inventory Management System.csproj|C:\\Users\\Tommy\\Desktop\\Inventory Management System\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8EB665CB-7CFE-4239-B8E5-0A9E41ADCAB5}|Inventory Management System.csproj|solutionrelative:product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB665CB-7CFE-4239-B8E5-0A9E41ADCAB5}|Inventory Management System.csproj|C:\\Users\\Tommy\\Desktop\\Inventory Management System\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8EB665CB-7CFE-4239-B8E5-0A9E41ADCAB5}|Inventory Management System.csproj|solutionrelative:brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB665CB-7CFE-4239-B8E5-0A9E41ADCAB5}|Inventory Management System.csproj|C:\\Users\\Tommy\\Desktop\\Inventory Management System\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB665CB-7CFE-4239-B8E5-0A9E41ADCAB5}|Inventory Management System.csproj|solutionrelative:brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB665CB-7CFE-4239-B8E5-0A9E41ADCAB5}|Inventory Management System.csproj|C:\\Users\\Tommy\\Desktop\\Inventory Management System\\prductmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB665CB-7CFE-4239-B8E5-0A9E41ADCAB5}|Inventory Management System.csproj|solutionrelative:prductmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB665CB-7CFE-4239-B8E5-0A9E41ADCAB5}|Inventory Management System.csproj|C:\\Users\\Tommy\\Desktop\\Inventory Management System\\prductmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8EB665CB-7CFE-4239-B8E5-0A9E41ADCAB5}|Inventory Management System.csproj|solutionrelative:prductmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "C:\\Users\\Tommy\\Desktop\\Inventory Management System\\Brand.cs",
+              "RelativeDocumentMoniker": "Brand.cs",
+              "ToolTip": "C:\\Users\\Tommy\\Desktop\\Inventory Management System\\Brand.cs",
+              "RelativeToolTip": "Brand.cs",
+              "ViewState": "AgIAABUAAABA/v///98ywB4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T19:48:52.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Brand.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Tommy\\Desktop\\Inventory Management System\\Brand.cs",
+              "RelativeDocumentMoniker": "Brand.cs",
+              "ToolTip": "C:\\Users\\Tommy\\Desktop\\Inventory Management System\\Brand.cs [Design]",
+              "RelativeToolTip": "Brand.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T19:48:43.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Tommy\\Desktop\\Inventory Management System\\Product.cs",
+              "RelativeDocumentMoniker": "Product.cs",
+              "ToolTip": "C:\\Users\\Tommy\\Desktop\\Inventory Management System\\Product.cs",
+              "RelativeToolTip": "Product.cs",
+              "ViewState": "AgIAAB0AAADsyszMzMwVwCUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T16:55:06.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Tommy\\Desktop\\Inventory Management System\\Product.cs",
+              "RelativeDocumentMoniker": "Product.cs",
+              "ToolTip": "C:\\Users\\Tommy\\Desktop\\Inventory Management System\\Product.cs [Design]",
+              "RelativeToolTip": "Product.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T16:52:31.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PrductModule.cs",
+              "DocumentMoniker": "C:\\Users\\Tommy\\Desktop\\Inventory Management System\\PrductModule.cs",
+              "RelativeDocumentMoniker": "PrductModule.cs",
+              "ToolTip": "C:\\Users\\Tommy\\Desktop\\Inventory Management System\\PrductModule.cs",
+              "RelativeToolTip": "PrductModule.cs",
+              "ViewState": "AgIAAIUAAADgMjMzM7MwwJsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T13:33:44.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PrductModule.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Tommy\\Desktop\\Inventory Management System\\PrductModule.cs",
+              "RelativeDocumentMoniker": "PrductModule.cs",
+              "ToolTip": "C:\\Users\\Tommy\\Desktop\\Inventory Management System\\PrductModule.cs [Design]",
+              "RelativeToolTip": "PrductModule.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T13:33:38.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Tommy\\Desktop\\Inventory Management System\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Tommy\\Desktop\\Inventory Management System\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwBIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T13:27:44.52Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
